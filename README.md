@@ -2,7 +2,7 @@
 
 Business & Information Systems student at NJIT, building web apps with Python, Flask, JavaScript and AI-assisted development.
 
-**Looking for:** Summer 2027 internships in solutions engineering or web development (NJ/NYC).
+**Looking for:** Summer 2027 internships in technology or business roles (NJ/NYC).
 
 ### Projects
 - 🌐 [Portfolio](https://ac2928.github.io/portfolio/): case studies of my projects
